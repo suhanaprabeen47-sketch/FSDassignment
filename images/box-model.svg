@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 340" role="img" aria-label="CSS box model: content surrounded by padding, border and margin">
+<rect x="10" y="10" width="500" height="320" rx="12" fill="#F4E1E0" stroke="#DFB6B2" stroke-dasharray="6 4"/>
+<text x="260" y="36" text-anchor="middle" font-family="system-ui,sans-serif" font-size="15" font-weight="600" fill="#6B5870">margin</text>
+<rect x="60" y="52" width="400" height="236" rx="8" fill="#DFB6B2" stroke="#854F6C" stroke-width="3"/>
+<text x="260" y="78" text-anchor="middle" font-family="system-ui,sans-serif" font-size="15" font-weight="600" fill="#522B5B">border</text>
+<rect x="95" y="90" width="330" height="164" rx="6" fill="#FCF8F7" stroke="#854F6C" stroke-dasharray="5 4"/>
+<text x="260" y="114" text-anchor="middle" font-family="system-ui,sans-serif" font-size="15" font-weight="600" fill="#522B5B">padding</text>
+<rect x="150" y="128" width="220" height="90" rx="6" fill="#522B5B"/>
+<text x="260" y="180" text-anchor="middle" font-family="system-ui,sans-serif" font-size="18" font-weight="600" fill="#F4E1E0">content</text>
+</svg>

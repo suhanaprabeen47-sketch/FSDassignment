@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="HyperText Markup Language: the standard markup language for web pages">
+<meta name="author" content="Suhana Prabeen">
+<meta name="copyright" content="Copyright © 2026 Suhana Prabeen">
+<title>HTML | Suhana Prabeen</title>
+<meta name="theme-color" content="#1F0F25">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Suhana Prabeen">
+<meta property="og:title" content="HTML | Suhana Prabeen">
+<meta property="og:description" content="HyperText Markup Language: the standard markup language for web pages">
+<link rel="icon" href="images/favicon.png" type="image/png">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Playfair+Display:wght@700&family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<nav class="navbar navbar-expand-lg navbar-dark site-nav sticky-top">
+  <div class="container">
+    <a class="navbar-brand" href="index.html" aria-label="Portfolio home"><span class="brand-mark" aria-hidden="true"><i class="fas fa-layer-group"></i></span><span class="brand-text">Portfolio</span></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0"><li class="nav-item"><a class="nav-link" href="index.html">Home</a></li><li class="nav-item"><a class="nav-link" href="fullstack.html">Full Stack</a></li><li class="nav-item"><a class="nav-link active" href="html.html" aria-current="page">HTML</a></li><li class="nav-item"><a class="nav-link" href="css.html">CSS</a></li><li class="nav-item"><a class="nav-link" href="js.html">JavaScript</a></li><li class="nav-item"><a class="nav-link" href="bs.html">Bootstrap</a></li></ul>
+      <div class="nav-actions ms-lg-3"><a class="btn btn-ghost btn-sm" href="login.html">Log in</a><a class="btn btn-brand btn-sm" href="register.html">Register</a></div>
+    </div>
+  </div>
+</nav>
+<header class="page-header theme-html">
+  <div class="container">
+    <div class="crumbs"><a href="index.html">Portfolio</a><i class="fas fa-chevron-right"></i>HTML</div>
+    <h1>HTML</h1>
+    <p class="lead">HyperText Markup Language: the standard markup language for web pages</p><a class="btn btn-brand btn-demo-link" href="#live-demo"><i class="fas fa-play me-2" aria-hidden="true"></i>Open the working example</a>
+  </div>
+</header>
+
+    <main class="page-body" id="main">
+        <div class="container">
+            <div class="row mb-5">
+                <div class="col-lg-6">
+                    <h2 class="mb-4">What is HTML?</h2>
+                    <p>HTML (HyperText Markup Language) is the standard markup language for documents designed to be displayed in a web browser. It can be assisted by technologies such as Cascading Style Sheets (CSS) and scripting languages such as JavaScript.</p>
+                    <p>HTML provides the structure of web pages, while CSS and JavaScript provide the presentation and behavior respectively. HTML elements are the building blocks of HTML pages and are represented by tags.</p>
+                    <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Learn More</a>
+                </div>
+                <div class="col-lg-6">
+                    <img src="images/topic-html.svg" alt="Illustration of HTML angle brackets representing page structure" class="img-fluid rounded-3 shadow" width="600" height="400">
+                </div>
+            </div>
+            
+            <h2 class="text-center mb-5">Key Features</h2>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="feature-card text-center p-4">
+                        <i class="fas fa-code feature-icon"></i>
+                        <h3>Markup Language</h3>
+                        <p>Uses tags to define elements and structure content on web pages.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="feature-card text-center p-4">
+                        <i class="fas fa-sitemap feature-icon"></i>
+                        <h3>Document Structure</h3>
+                        <p>Defines the structure of web documents with headings, paragraphs, lists, etc.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="feature-card text-center p-4">
+                        <i class="fas fa-link feature-icon"></i>
+                        <h3>Hypertext</h3>
+                        <p>Allows creation of hyperlinks to connect documents to each other.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="row mt-5">
+                <div class="col-12">
+                    <h2 class="mb-4">HTML Examples</h2>
+                    <div class="html-example">
+                        <h3>Basic HTML Document Structure</h3>
+                        <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;
+    &lt;title&gt;Page Title&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;h1&gt;My First Heading&lt;/h1&gt;
+    &lt;p&gt;My first paragraph.&lt;/p&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+                    </div>
+                    <!-- Pure HTML Live Demo: Contact Form -->
+                    <div class="html-example">
+                        <h3>Pure HTML Live Demo: Contact Form</h3>
+                        <form>
+                            <label for="name">Name:</label><br>
+                            <input type="text" id="name" name="name" autocomplete="name" required><br><br>
+                            <label for="email">Email:</label><br>
+                            <input type="email" id="email" name="email" autocomplete="email" required><br><br>
+                            <label for="message">Message:</label><br>
+                            <textarea id="message" name="message" required></textarea><br><br>
+                            <input type="submit" value="Send">
+                        </form>
+                    </div>
+                    
+                    <div class="html-example">
+                        <h3>Common HTML Tags</h3>
+                        <ul>
+                            <li><span class="html-tag">&lt;html&gt;</span>: Root element of an HTML page</li>
+                            <li><span class="html-tag">&lt;head&gt;</span>: Contains meta information about the document</li>
+                            <li><span class="html-tag">&lt;title&gt;</span>: Specifies a title for the document</li>
+                            <li><span class="html-tag">&lt;body&gt;</span>: Contains the visible page content</li>
+                            <li><span class="html-tag">&lt;h1&gt;</span> to <span class="html-tag">&lt;h6&gt;</span>: HTML headings</li>
+                            <li><span class="html-tag">&lt;p&gt;</span>: Defines a paragraph</li>
+                            <li><span class="html-tag">&lt;a&gt;</span>: Defines a hyperlink</li>
+                            <li><span class="html-tag">&lt;img&gt;</span>: Defines an image</li>
+                            <li><span class="html-tag">&lt;div&gt;</span>: Defines a section in a document</li>
+                            <li><span class="html-tag">&lt;span&gt;</span>: Defines a section in a document (inline)</li>
+                        </ul>
+                    </div>
+                    
+                    <h3 class="mt-4">How it works:</h3>
+<p>
+The <code>&lt;h1&gt;</code> tag defines the largest heading on the page, usually for titles.  
+The <code>&lt;p&gt;</code> tag is used to write a paragraph of text.  
+The <code>&lt;ul&gt;</code> and <code>&lt;li&gt;</code> tags create an unordered list with bullet points.  
+When the browser loads the page, it interprets each HTML tag and displays the structure accordingly.
+</p>
+
+                    <div class="html-example">
+                        <h3>HTML5 Semantic Elements</h3>
+                        <p>HTML5 introduced semantic elements that clearly define their content:</p>
+                        <ul>
+                            <li><span class="html-tag">&lt;header&gt;</span>: Defines a header for a document or section</li>
+                            <li><span class="html-tag">&lt;nav&gt;</span>: Defines navigation links</li>
+                            <li><span class="html-tag">&lt;section&gt;</span>: Defines a section in a document</li>
+                            <li><span class="html-tag">&lt;article&gt;</span>: Defines independent, self-contained content</li>
+                            <li><span class="html-tag">&lt;aside&gt;</span>: Defines content aside from the page content</li>
+                            <li><span class="html-tag">&lt;footer&gt;</span>: Defines a footer for a document or section</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    
+<div class="container"><section class="depth" id="in-depth" aria-labelledby="depth-h"><p class="eyebrow">In depth</p><h2 id="depth-h">HTML in depth</h2><p>HTML describes what content is, not how it looks. Choosing the right element makes a page accessible, searchable and easier to maintain.</p><h3>Anatomy of an element</h3><figure class="code-block"><figcaption>A link element</figcaption><pre><code>&lt;a href="about.html" target="_blank"&gt;Read more&lt;/a&gt;</code></pre></figure><div class="table-responsive"><table class="spec-table"><caption>The parts of an HTML element</caption><thead><tr><th scope="col">Part</th><th scope="col">In the example</th><th scope="col">Purpose</th></tr></thead><tbody><tr><th scope="row">Opening tag</th><td><code>&lt;a ...&gt;</code></td><td>Starts the element and names its type</td></tr><tr><th scope="row">Attribute</th><td><code>href="about.html"</code></td><td>Gives extra information, here the link destination</td></tr><tr><th scope="row">Content</th><td>Read more</td><td>What the user sees and clicks</td></tr><tr><th scope="row">Closing tag</th><td><code>&lt;/a&gt;</code></td><td>Ends the element</td></tr></tbody></table></div><h3>A complete semantic page</h3><figure class="code-block"><figcaption>index.html</figcaption><pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+&lt;head&gt;
+  &lt;meta charset="utf-8"&gt;
+  &lt;meta name="viewport" content="width=device-width, initial-scale=1"&gt;
+  &lt;title&gt;My Study Notes&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;header&gt;
+    &lt;h1&gt;My Study Notes&lt;/h1&gt;
+    &lt;nav&gt;&lt;a href="#html"&gt;HTML&lt;/a&gt; &lt;a href="#css"&gt;CSS&lt;/a&gt;&lt;/nav&gt;
+  &lt;/header&gt;
+  &lt;main&gt;
+    &lt;article id="html"&gt;
+      &lt;h2&gt;HTML&lt;/h2&gt;
+      &lt;p&gt;HTML gives a page its structure.&lt;/p&gt;
+      &lt;img src="structure.png" alt="Diagram of a page with header, main and footer"&gt;
+    &lt;/article&gt;
+    &lt;aside&gt;&lt;p&gt;Tip: validate your markup.&lt;/p&gt;&lt;/aside&gt;
+  &lt;/main&gt;
+  &lt;footer&gt;&lt;small&gt;&amp;copy; 2026&lt;/small&gt;&lt;/footer&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre></figure><p>The <code>lang</code> attribute helps screen readers pronounce text correctly, the <code>viewport</code> meta tag makes the page behave on phones, and each landmark element (<code>header</code>, <code>nav</code>, <code>main</code>, <code>aside</code>, <code>footer</code>) lets assistive technology jump straight to a region.</p><h3>Form input types</h3><div class="table-responsive"><table class="spec-table"><caption>Common input types and what they provide</caption><thead><tr><th scope="col">Type</th><th scope="col">Used for</th><th scope="col">Built-in benefit</th></tr></thead><tbody><tr><th scope="row"><code>text</code></th><td>Short free text such as a name</td><td>Works everywhere</td></tr><tr><th scope="row"><code>email</code></th><td>Email addresses</td><td>Checks the format and shows an email keyboard on phones</td></tr><tr><th scope="row"><code>password</code></th><td>Secret values</td><td>Hides the characters as they are typed</td></tr><tr><th scope="row"><code>number</code></th><td>Quantities</td><td>Accepts only numbers and supports <code>min</code> and <code>max</code></td></tr><tr><th scope="row"><code>date</code></th><td>Calendar dates</td><td>Shows a date picker</td></tr><tr><th scope="row"><code>checkbox</code></th><td>On or off choices</td><td>Can be required, for example to accept terms</td></tr></tbody></table></div><h3>Accessibility checklist</h3><ul><li>Set the <code>lang</code> attribute on the <code>html</code> element.</li><li>Give every meaningful image <code>alt</code> text, and use <code>alt=""</code> for decoration.</li><li>Connect each form control to a <code>label</code> with <code>for</code> and <code>id</code>.</li><li>Use one <code>h1</code> and keep headings in order.</li><li>Write link text that makes sense alone, such as "Read about HTML" instead of "click here".</li><li>Make sure everything can be reached and used with the keyboard.</li></ul><p class="refs"><strong>Further reading:</strong> <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank" rel="noopener noreferrer">MDN: HTML</a> · <a href="https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Accessibility/HTML" target="_blank" rel="noopener noreferrer">MDN: HTML accessibility</a></p></section></div>
+<div class="container"><section class="playground-section" id="live-demo" aria-labelledby="pg-h"><p class="eyebrow">HTML live demo</p><h2 id="pg-h">Write HTML and see it render</h2><p class="pg-intro">Change the markup, add elements or break a tag and watch the preview react. Try removing a label or the required attribute from the form.</p><div id="playground" data-topic="html"></div></section></div>
+<div class="container"><section class="takeaways" aria-labelledby="take-h"><p class="eyebrow">Key takeaways</p><h2 id="take-h">Writing HTML that is clear and accessible</h2><div class="row g-3"><div class="col-md-6"><div class="take-card"><i class="fas fa-sitemap take-ico" aria-hidden="true"></i><div><h3>Use semantic elements</h3><p>Elements such as header, nav, main, section and footer describe meaning, which helps screen readers and search engines.</p></div></div></div><div class="col-md-6"><div class="take-card"><i class="fas fa-tag take-ico" aria-hidden="true"></i><div><h3>Label every form control</h3><p>Link each label to its input with for and id, and add attributes such as required and autocomplete to guide the user.</p></div></div></div><div class="col-md-6"><div class="take-card"><i class="fas fa-image take-ico" aria-hidden="true"></i><div><h3>Describe your images</h3><p>Meaningful images need alt text; purely decorative ones should have an empty alt so assistive technology skips them.</p></div></div></div><div class="col-md-6"><div class="take-card"><i class="fas fa-heading take-ico" aria-hidden="true"></i><div><h3>Keep a logical outline</h3><p>Use one h1 per page and nest headings in order, so the page makes sense without its styling.</p></div></div></div></div></section></div>
+<div class="container"><section class="quiz-card" aria-labelledby="quiz-h"><p class="eyebrow">Knowledge check</p><h2 id="quiz-h">Test your understanding</h2><div id="quiz" data-topic="html"></div></section></div>
+<div class="container"><nav class="pager" aria-label="Topic navigation"><a class="pager-link prev" href="fullstack.html"><small>Previous</small><span><i class="fas fa-arrow-left"></i> Full Stack Development</span></a><a class="pager-link next" href="css.html"><small>Next</small><span>CSS <i class="fas fa-arrow-right"></i></span></a></nav></div>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-5"><div class="footer-brand"><img src="images/logo.png" alt="" width="44" height="44"><span>Suhana Prabeen</span></div><p class="mb-0">A full stack development portfolio covering the fundamentals: how the web fits together, HTML, CSS, JavaScript and Bootstrap.</p></div>
+      <div class="col-6 col-lg-3 offset-lg-1"><h5>Explore</h5><ul class="footer-links"><li><a href="index.html">Home</a></li><li><a href="fullstack.html">Full Stack</a></li><li><a href="html.html">HTML</a></li><li><a href="css.html">CSS</a></li><li><a href="js.html">JavaScript</a></li><li><a href="bs.html">Bootstrap</a></li></ul></div>
+      <div class="col-6 col-lg-3"><h5>Connect</h5><div class="social-links"><!-- Add your real profile URLs to the commented icons below, then uncomment them. -->
+        <!-- <a href="#" class="social-icon" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a> -->
+        <!-- <a href="#" class="social-icon" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a> -->
+        <!-- <a href="#" class="social-icon" aria-label="Instagram"><i class="fab fa-instagram"></i></a> -->
+        <a href="https://wa.me/9779700005604" class="social-icon" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a></div></div>
+    </div>
+    <div class="footer-bottom text-center">&copy; 2026 Suhana Prabeen. All rights reserved.</div>
+  </div>
+</footer>
+<button class="top-move" id="move-top" type="button" aria-label="Back to top"><i class="fas fa-arrow-up"></i></button>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+<script src="playground.js"></script>
+<script src="quiz.js"></script>
+
+</body>
+</html>

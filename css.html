@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Cascading Style Sheets: the language for styling web pages">
+<meta name="author" content="Suhana Prabeen">
+<meta name="copyright" content="Copyright © 2026 Suhana Prabeen">
+<title>CSS | Suhana Prabeen</title>
+<meta name="theme-color" content="#1F0F25">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Suhana Prabeen">
+<meta property="og:title" content="CSS | Suhana Prabeen">
+<meta property="og:description" content="Cascading Style Sheets: the language for styling web pages">
+<link rel="icon" href="images/favicon.png" type="image/png">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Playfair+Display:wght@700&family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<nav class="navbar navbar-expand-lg navbar-dark site-nav sticky-top">
+  <div class="container">
+    <a class="navbar-brand" href="index.html" aria-label="Portfolio home"><span class="brand-mark" aria-hidden="true"><i class="fas fa-layer-group"></i></span><span class="brand-text">Portfolio</span></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0"><li class="nav-item"><a class="nav-link" href="index.html">Home</a></li><li class="nav-item"><a class="nav-link" href="fullstack.html">Full Stack</a></li><li class="nav-item"><a class="nav-link" href="html.html">HTML</a></li><li class="nav-item"><a class="nav-link active" href="css.html" aria-current="page">CSS</a></li><li class="nav-item"><a class="nav-link" href="js.html">JavaScript</a></li><li class="nav-item"><a class="nav-link" href="bs.html">Bootstrap</a></li></ul>
+      <div class="nav-actions ms-lg-3"><a class="btn btn-ghost btn-sm" href="login.html">Log in</a><a class="btn btn-brand btn-sm" href="register.html">Register</a></div>
+    </div>
+  </div>
+</nav>
+<header class="page-header theme-css">
+  <div class="container">
+    <div class="crumbs"><a href="index.html">Portfolio</a><i class="fas fa-chevron-right"></i>CSS</div>
+    <h1>CSS</h1>
+    <p class="lead">Cascading Style Sheets: the language for styling web pages</p><a class="btn btn-brand btn-demo-link" href="#live-demo"><i class="fas fa-play me-2" aria-hidden="true"></i>Open the working example</a>
+  </div>
+</header>
+
+    <main class="page-body" id="main">
+        <div class="container">
+            <div class="row mb-5">
+                <div class="col-lg-6">
+                    <h2 class="mb-4">What is CSS?</h2>
+                    <p>CSS (Cascading Style Sheets) is a stylesheet language used to describe the presentation of a document written in HTML or XML. CSS describes how elements should be rendered on screen, on paper, in speech, or on other media.</p>
+                    <p>CSS is one of the cornerstone technologies of the World Wide Web, alongside HTML and JavaScript. CSS is designed to enable the separation of presentation and content, including layout, colors, and fonts.</p>
+                    <a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Learn More</a>
+                </div>
+                <div class="col-lg-6">
+                    <img src="images/topic-css.svg" alt="Illustration of curly braces representing CSS rules" class="img-fluid rounded-3 shadow" width="600" height="400">
+                </div>
+            </div>
+            
+            <h2 class="text-center mb-5">Key Features</h2>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="feature-card text-center p-4">
+                        <i class="fas fa-paint-brush feature-icon"></i>
+                        <h3>Styling</h3>
+                        <p>Control colors, fonts, spacing, and other visual aspects of your web pages.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="feature-card text-center p-4">
+                        <i class="fas fa-th feature-icon"></i>
+                        <h3>Layout</h3>
+                        <p>Create complex layouts with Flexbox, Grid, and traditional positioning.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="feature-card text-center p-4">
+                        <i class="fas fa-mobile-alt feature-icon"></i>
+                        <h3>Responsiveness</h3>
+                        <p>Make your designs adapt to different screen sizes with media queries.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="row mt-5">
+                <div class="col-12">
+                    <h2 class="mb-4">CSS Examples</h2>
+                    <div class="css-example">
+                        <h3>Basic CSS Syntax</h3>
+                        <pre><code>selector {
+    property: value;
+    another-property: value;
+}</code></pre>
+                    </div>
+                    <!-- Pure CSS Live Demo: Animated Box -->
+                    <div class="css-example">
+                        <h3>Pure CSS Live Demo: Animated Box</h3>
+                        <div class="animated-box-demo">
+                            <div class="animated-box"></div>
+                        </div>
+                        <style>
+                        .animated-box-demo {
+                            display: flex;
+                            justify-content: center;
+                            align-items: center;
+                            height: 120px;
+                        }
+                        .animated-box {
+                            width: 60px;
+                            height: 60px;
+                            background: #1abc9c;
+                            border-radius: 10px;
+                            animation: moveBox 2s infinite alternate;
+                        }
+                        @keyframes moveBox {
+                            0% { transform: translateX(0); }
+                            100% { transform: translateX(120px); }
+                        }
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    transition: all 0.3s ease;
+}
+
+                        </style>
+                    </div>
+                    <h3 class="mt-4">How it works:</h3>
+<p>
+In the example, the <code>p</code> selector targets all paragraphs on the page and changes the text color to blue.  
+The <code>.hover-box</code> class applies a background color and padding to a box element.  
+When the user hovers over it, the <code>:hover</code> pseudo-class changes the background color to green.  
+This shows how CSS rules are applied to HTML elements to control their appearance and interactions.
+</p>
+
+                    <div class="css-example">
+                        <h3>Common CSS Properties</h3>
+                        <ul>
+                            <li><span class="css-property">color</span>: Sets text color</li>
+                            <li><span class="css-property">background-color</span>: Sets background color</li>
+                            <li><span class="css-property">font-family</span>: Specifies font</li>
+                            <li><span class="css-property">font-size</span>: Sets text size</li>
+                            <li><span class="css-property">margin</span>: Sets outer spacing</li>
+                            <li><span class="css-property">padding</span>: Sets inner spacing</li>
+                            <li><span class="css-property">border</span>: Creates borders</li>
+                            <li><span class="css-property">display</span>: Controls layout flow</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="css-example">
+                        <h3>CSS Box Model</h3>
+                        <img src="images/box-model.svg" alt="Diagram of the CSS box model: content, then padding, border and margin around it" class="img-fluid" width="520" height="340" loading="lazy">
+                        <p class="mt-3">The CSS box model is essentially a box that wraps around every HTML element.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    
+<div class="container"><section class="depth" id="in-depth" aria-labelledby="depth-h"><p class="eyebrow">In depth</p><h2 id="depth-h">CSS in depth</h2><p>CSS controls presentation. Understanding how the browser decides between competing rules, and how layout tools work, is what separates guessing from designing.</p><h3>Selectors and specificity</h3><div class="table-responsive"><table class="spec-table"><caption>How the browser ranks conflicting rules</caption><thead><tr><th scope="col">Selector type</th><th scope="col">Example</th><th scope="col">Specificity</th></tr></thead><tbody><tr><th scope="row">Element</th><td><code>p</code></td><td>Lowest</td></tr><tr><th scope="row">Class</th><td><code>.card</code></td><td>Higher than an element</td></tr><tr><th scope="row">ID</th><td><code>#nav</code></td><td>Higher than a class</td></tr><tr><th scope="row">Inline style</th><td><code>style="color: red"</code></td><td>Higher than any selector</td></tr><tr><th scope="row"><code>!important</code></th><td><code>color: red !important</code></td><td>Overrides normal rules, so use it rarely</td></tr></tbody></table></div><p>When two rules target the same property, the more specific selector wins. If specificity is equal, the rule written later wins. This is the cascade. Using classes rather than IDs or inline styles keeps rules easy to override.</p><h3>Flexbox and Grid</h3><figure class="code-block"><figcaption>Flexbox: one dimension (a row or a column)</figcaption><pre><code>.toolbar {
+  display: flex;
+  justify-content: space-between; /* spacing along the main axis */
+  align-items: center;            /* alignment across it */
+  gap: 1rem;
+}</code></pre></figure><figure class="code-block"><figcaption>Grid: two dimensions (rows and columns together)</figcaption><pre><code>.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.5rem;
+}</code></pre></figure><h3>Responsive design with media queries</h3><figure class="code-block"><figcaption>Mobile first: start small, then enhance</figcaption><pre><code>.card-list { display: grid; gap: 1rem; }            /* one column on phones */
+
+@media (min-width: 768px) {
+  .card-list { grid-template-columns: repeat(2, 1fr); }  /* two on tablets */
+}
+@media (min-width: 992px) {
+  .card-list { grid-template-columns: repeat(3, 1fr); }  /* three on desktops */
+}</code></pre></figure><h3>Variables keep a design consistent</h3><figure class="code-block"><figcaption>Custom properties</figcaption><pre><code>:root {
+  --brand: #522B5B;
+  --radius: 12px;
+}
+.button {
+  background: var(--brand);
+  border-radius: var(--radius);
+}</code></pre></figure><ul><li><code>rem</code> scales with the root font size, which respects user settings.</li><li><code>%</code> and <code>vw</code> scale with the container or the viewport.</li><li><code>px</code> is fixed, so it suits borders and fine details.</li></ul><p class="refs"><strong>Further reading:</strong> <a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank" rel="noopener noreferrer">MDN: CSS</a> · <a href="https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/CSS_layout/Responsive_Design" target="_blank" rel="noopener noreferrer">MDN: Responsive design</a></p></section></div>
+<div class="container"><section class="playground-section" id="live-demo" aria-labelledby="pg-h"><p class="eyebrow">CSS live demo</p><h2 id="pg-h">Style the page and see it change</h2><p class="pg-intro">Open the CSS tab and edit values such as justify-content, padding or the animation duration. Use the device buttons to test different screen widths.</p><div id="playground" data-topic="css"></div></section></div>
+<div class="container"><section class="takeaways" aria-labelledby="take-h"><p class="eyebrow">Key takeaways</p><h2 id="take-h">Writing CSS that scales</h2><div class="row g-3"><div class="col-md-6"><div class="take-card"><i class="fas fa-mobile-screen take-ico" aria-hidden="true"></i><div><h3>Design mobile first</h3><p>Start with the small-screen layout, then add media queries as the viewport grows. Prefer relative units such as rem and %.</p></div></div></div><div class="col-md-6"><div class="take-card"><i class="fas fa-table-columns take-ico" aria-hidden="true"></i><div><h3>Choose the right layout tool</h3><p>Flexbox suits one-dimensional rows or columns; Grid suits two-dimensional layouts with rows and columns together.</p></div></div></div><div class="col-md-6"><div class="take-card"><i class="fas fa-palette take-ico" aria-hidden="true"></i><div><h3>Reuse values with variables</h3><p>Custom properties keep colours and spacing consistent and make a redesign a one-line change.</p></div></div></div><div class="col-md-6"><div class="take-card"><i class="fas fa-universal-access take-ico" aria-hidden="true"></i><div><h3>Respect user preferences</h3><p>Keep visible focus styles, check colour contrast, and reduce motion for people who ask for it.</p></div></div></div></div></section></div>
+<div class="container"><section class="quiz-card" aria-labelledby="quiz-h"><p class="eyebrow">Knowledge check</p><h2 id="quiz-h">Test your understanding</h2><div id="quiz" data-topic="css"></div></section></div>
+<div class="container"><nav class="pager" aria-label="Topic navigation"><a class="pager-link prev" href="html.html"><small>Previous</small><span><i class="fas fa-arrow-left"></i> HTML</span></a><a class="pager-link next" href="js.html"><small>Next</small><span>JavaScript <i class="fas fa-arrow-right"></i></span></a></nav></div>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-5"><div class="footer-brand"><img src="images/logo.png" alt="" width="44" height="44"><span>Suhana Prabeen</span></div><p class="mb-0">A full stack development portfolio covering the fundamentals: how the web fits together, HTML, CSS, JavaScript and Bootstrap.</p></div>
+      <div class="col-6 col-lg-3 offset-lg-1"><h5>Explore</h5><ul class="footer-links"><li><a href="index.html">Home</a></li><li><a href="fullstack.html">Full Stack</a></li><li><a href="html.html">HTML</a></li><li><a href="css.html">CSS</a></li><li><a href="js.html">JavaScript</a></li><li><a href="bs.html">Bootstrap</a></li></ul></div>
+      <div class="col-6 col-lg-3"><h5>Connect</h5><div class="social-links"><!-- Add your real profile URLs to the commented icons below, then uncomment them. -->
+        <!-- <a href="#" class="social-icon" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a> -->
+        <!-- <a href="#" class="social-icon" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a> -->
+        <!-- <a href="#" class="social-icon" aria-label="Instagram"><i class="fab fa-instagram"></i></a> -->
+        <a href="https://wa.me/9779700005604" class="social-icon" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a></div></div>
+    </div>
+    <div class="footer-bottom text-center">&copy; 2026 Suhana Prabeen. All rights reserved.</div>
+  </div>
+</footer>
+<button class="top-move" id="move-top" type="button" aria-label="Back to top"><i class="fas fa-arrow-up"></i></button>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+<script src="playground.js"></script>
+<script src="quiz.js"></script>
+
+</body>
+</html>

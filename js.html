@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="The programming language that makes web pages interactive">
+<meta name="author" content="Suhana Prabeen">
+<meta name="copyright" content="Copyright © 2026 Suhana Prabeen">
+<title>JavaScript | Suhana Prabeen</title>
+<meta name="theme-color" content="#1F0F25">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Suhana Prabeen">
+<meta property="og:title" content="JavaScript | Suhana Prabeen">
+<meta property="og:description" content="The programming language that makes web pages interactive">
+<link rel="icon" href="images/favicon.png" type="image/png">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Playfair+Display:wght@700&family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<nav class="navbar navbar-expand-lg navbar-dark site-nav sticky-top">
+  <div class="container">
+    <a class="navbar-brand" href="index.html" aria-label="Portfolio home"><span class="brand-mark" aria-hidden="true"><i class="fas fa-layer-group"></i></span><span class="brand-text">Portfolio</span></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0"><li class="nav-item"><a class="nav-link" href="index.html">Home</a></li><li class="nav-item"><a class="nav-link" href="fullstack.html">Full Stack</a></li><li class="nav-item"><a class="nav-link" href="html.html">HTML</a></li><li class="nav-item"><a class="nav-link" href="css.html">CSS</a></li><li class="nav-item"><a class="nav-link active" href="js.html" aria-current="page">JavaScript</a></li><li class="nav-item"><a class="nav-link" href="bs.html">Bootstrap</a></li></ul>
+      <div class="nav-actions ms-lg-3"><a class="btn btn-ghost btn-sm" href="login.html">Log in</a><a class="btn btn-brand btn-sm" href="register.html">Register</a></div>
+    </div>
+  </div>
+</nav>
+<header class="page-header theme-js">
+  <div class="container">
+    <div class="crumbs"><a href="index.html">Portfolio</a><i class="fas fa-chevron-right"></i>JavaScript</div>
+    <h1>JavaScript</h1>
+    <p class="lead">The programming language that makes web pages interactive</p><a class="btn btn-brand btn-demo-link" href="#live-demo"><i class="fas fa-play me-2" aria-hidden="true"></i>Open the working example</a>
+  </div>
+</header>
+
+    <main class="page-body" id="main">
+        <div class="container">
+            <div class="row mb-5">
+                <div class="col-lg-6">
+                    <h2 class="mb-4">What is JavaScript?</h2>
+                    <p>JavaScript (often abbreviated as JS) is a high-level, interpreted programming language that conforms to the ECMAScript specification. JavaScript has curly-bracket syntax, dynamic typing, prototype-based object-orientation, and first-class functions.</p>
+                    <p>Alongside HTML and CSS, JavaScript is one of the core technologies of the World Wide Web. JavaScript enables interactive web pages and is an essential part of web applications. The vast majority of websites use it, and major web browsers have a dedicated JavaScript engine to execute it.</p>
+                    <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Learn More</a>
+                </div>
+                <div class="col-lg-6">
+                    <img src="images/topic-js.svg" alt="Illustration of the letters JS representing JavaScript behaviour" class="img-fluid rounded-3 shadow" width="600" height="400">
+                </div>
+            </div>
+            
+            <h2 class="text-center mb-5">Key Features</h2>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="feature-card text-center p-4">
+                        <i class="fas fa-magic feature-icon"></i>
+                        <h3>Interactivity</h3>
+                        <p>Makes web pages dynamic and interactive by responding to user actions.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="feature-card text-center p-4">
+                        <i class="fas fa-cogs feature-icon"></i>
+                        <h3>Versatility</h3>
+                        <p>Can be used for both front-end and back-end development (with Node.js).</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="feature-card text-center p-4">
+                        <i class="fas fa-boxes feature-icon"></i>
+                        <h3>Frameworks</h3>
+                        <p>Numerous frameworks like React, Angular, and Vue for building complex apps.</p>
+                    </div>
+                </div>
+            </div>
+            
+            
+            <div class="row mt-5">
+                <div class="col-12">
+                    <h2 class="mb-4">JavaScript Examples</h2>
+                    <div class="js-example">
+                        <h3>Basic JavaScript Syntax</h3>
+                        <pre><code>// Variable declaration
+let message = "Hello, World!";
+
+// Function definition
+function showAlert() {
+    alert(message);
+}
+
+// Event listener
+document.getElementById("myButton").addEventListener("click", showAlert);</code></pre>
+                    </div>
+                    <h3 class="mt-4">How it works:</h3>
+<p>
+In the example, <code>document.getElementById()</code> is used to find an element by its ID in the HTML.  
+An <code>addEventListener()</code> is added to a button, so when it is clicked, JavaScript code runs.  
+The code changes the background color of the page or displays a greeting message.  
+This demonstrates how JavaScript makes a web page interactive by responding to user actions.
+</p>
+
+                    <!-- Pure JavaScript Live Demo: Button Changes Color -->
+                    <div class="js-example">
+                        <h3>Pure JavaScript Live Demo: Button Changes Color</h3>
+                        <button id="colorChangeBtn" class="btn btn-secondary">Change My Color</button>
+                        <script>
+                        const colorBtn = document.getElementById('colorChangeBtn');
+                        const colors = ['#1abc9c', '#e67e22', '#9b59b6', '#e74c3c', '#2c3e50'];
+                        let colorIndex = 0;
+                        colorBtn.addEventListener('click', function() {
+                            colorIndex = (colorIndex + 1) % colors.length;
+                            colorBtn.style.backgroundColor = colors[colorIndex];
+                        });
+                        </script>
+                    </div>
+                    
+                    <div class="js-example">
+                        <h3>Common JavaScript Concepts</h3>
+                        <ul>
+                            <li><span class="js-keyword">Variables</span>: Store data values (let, const, var)</li>
+                            <li><span class="js-keyword">Functions</span>: Reusable blocks of code</li>
+                            <li><span class="js-keyword">Objects</span>: Collections of key-value pairs</li>
+                            <li><span class="js-keyword">Arrays</span>: Ordered lists of values</li>
+                            <li><span class="js-keyword">Conditionals</span>: if/else statements</li>
+                            <li><span class="js-keyword">Loops</span>: for, while, do-while</li>
+                            <li><span class="js-keyword">Events</span>: Respond to user actions</li>
+                            <li><span class="js-keyword">DOM Manipulation</span>: Change HTML/CSS</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="js-example">
+                        <h3>Modern JavaScript (ES6+) Features</h3>
+                        <ul>
+                            <li><span class="js-keyword">Arrow Functions</span>: Shorter function syntax</li>
+                            <li><span class="js-keyword">Classes</span>: Object-oriented programming</li>
+                            <li><span class="js-keyword">Modules</span>: Import/export functionality</li>
+                            <li><span class="js-keyword">Promises</span>: Handle asynchronous operations</li>
+                            <li><span class="js-keyword">Template Literals</span>: String interpolation</li>
+                            <li><span class="js-keyword">Destructuring</span>: Extract values from arrays/objects</li>
+                            <li><span class="js-keyword">Spread/Rest</span>: Work with arrays/objects</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="js-example">
+                        <h3>Try It Yourself</h3>
+                        <div class="mb-3">
+                            <label for="nameInput" class="form-label">Enter your name:</label>
+                            <input type="text" class="form-control" id="nameInput">
+                        </div>
+                        <button id="greetButton" class="btn btn-primary">Greet Me</button>
+                        <p id="greetingOutput" class="mt-3"></p>
+                        
+                        <script>
+                            document.getElementById('greetButton').addEventListener('click', function() {
+                                const name = document.getElementById('nameInput').value || 'Guest';
+                                document.getElementById('greetingOutput').textContent = `Hello, ${name}! Welcome to JavaScript!`;
+                            });
+                        </script>
+                    </div>
+                </div>
+            </div>
+        </div>
+    
+<div class="container"><section class="depth" id="in-depth" aria-labelledby="depth-h"><p class="eyebrow">In depth</p><h2 id="depth-h">JavaScript in depth</h2><p>JavaScript turns a static page into an application. The key ideas are storing values, grouping logic in functions, reacting to events, changing the page through the DOM, and talking to servers.</p><h3>Data types</h3><div class="table-responsive"><table class="spec-table"><caption>The main JavaScript data types</caption><thead><tr><th scope="col">Type</th><th scope="col">Example</th><th scope="col">Notes</th></tr></thead><tbody><tr><th scope="row">String</th><td><code>"Hello"</code></td><td>Text, written in quotes or backticks</td></tr><tr><th scope="row">Number</th><td><code>42</code>, <code>3.14</code></td><td>One type for whole and decimal numbers</td></tr><tr><th scope="row">Boolean</th><td><code>true</code>, <code>false</code></td><td>Used in conditions</td></tr><tr><th scope="row">Array</th><td><code>[1, 2, 3]</code></td><td>An ordered list</td></tr><tr><th scope="row">Object</th><td><code>{ name: "Asha" }</code></td><td>Named values grouped together</td></tr><tr><th scope="row"><code>null</code> and <code>undefined</code></th><td><code>let x;</code></td><td>Represent "no value" in different ways</td></tr></tbody></table></div><h3>Working with arrays and objects</h3><figure class="code-block"><figcaption>Filter and transform a list</figcaption><pre><code>const students = [
+  { name: "Asha", score: 82 },
+  { name: "Ram",  score: 67 },
+  { name: "Sita", score: 91 }
+];
+
+const passed = students
+  .filter(s =&gt; s.score &gt;= 70)   // keep scores of 70 or more
+  .map(s =&gt; s.name);            // keep only the names
+
+console.log(passed); // ["Asha", "Sita"]</code></pre></figure><h3>Events and the DOM</h3><figure class="code-block"><figcaption>Respond to a click and update the page</figcaption><pre><code>const button = document.querySelector("#save");   // 1. find the element
+const status = document.querySelector("#status");
+
+button.addEventListener("click", () =&gt; {          // 2. listen for an event
+  status.textContent = "Saved!";                  // 3. change the page
+  status.classList.add("success");
+});</code></pre></figure><p>Setting <code>textContent</code> inserts plain text. Using <code>innerHTML</code> with text that a user typed can run malicious scripts, so it should be avoided for untrusted input.</p><h3>Asynchronous code with fetch</h3><figure class="code-block"><figcaption>Load data and handle errors</figcaption><pre><code>async function loadUsers() {
+  try {
+    const res = await fetch("https://jsonplaceholder.typicode.com/users");
+    if (!res.ok) throw new Error("HTTP " + res.status);
+    const users = await res.json();
+    console.log(users.length + " users loaded");
+  } catch (err) {
+    console.error("Could not load users:", err.message);
+  }
+}
+loadUsers();</code></pre></figure><p><code>await</code> pauses the function until the request finishes without freezing the page, and <code>try</code>/<code>catch</code> lets the program recover when the network fails.</p><h3>Debugging tips</h3><ul><li>Use <code>console.log</code> to inspect values while the code runs.</li><li>Open the browser DevTools Console to read error messages and line numbers.</li><li>Use the Sources panel to add a breakpoint and step through the code line by line.</li><li>Change one thing at a time, then test again.</li></ul><p class="refs"><strong>Further reading:</strong> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noopener noreferrer">MDN: JavaScript</a> · <a href="https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch" target="_blank" rel="noopener noreferrer">MDN: Using fetch</a></p></section></div>
+<div class="container"><section class="playground-section" id="live-demo" aria-labelledby="pg-h"><p class="eyebrow">JavaScript live demo</p><h2 id="pg-h">Add behaviour with code</h2><p class="pg-intro">Edit the JavaScript tab and press Run. Each example uses events and DOM updates, and anything you pass to console.log appears below the preview.</p><div id="playground" data-topic="js"></div></section></div>
+<div class="container"><section class="takeaways" aria-labelledby="take-h"><p class="eyebrow">Key takeaways</p><h2 id="take-h">Writing JavaScript you can maintain</h2><div class="row g-3"><div class="col-md-6"><div class="take-card"><i class="fas fa-equals take-ico" aria-hidden="true"></i><div><h3>Declare and compare carefully</h3><p>Prefer const and let over var, and use === so values are not silently converted between types.</p></div></div></div><div class="col-md-6"><div class="take-card"><i class="fas fa-computer-mouse take-ico" aria-hidden="true"></i><div><h3>Listen for events</h3><p>Select elements and attach addEventListener handlers in the script instead of writing onclick inside the HTML.</p></div></div></div><div class="col-md-6"><div class="take-card"><i class="fas fa-circle-check take-ico" aria-hidden="true"></i><div><h3>Validate and handle errors</h3><p>Check user input before using it, and wrap risky work in try/catch so one failure does not stop the page.</p></div></div></div><div class="col-md-6"><div class="take-card"><i class="fas fa-lock take-ico" aria-hidden="true"></i><div><h3>Insert text safely</h3><p>Use textContent when showing user input; inserting it as HTML can open the page to cross-site scripting.</p></div></div></div></div></section></div>
+<div class="container"><section class="quiz-card" aria-labelledby="quiz-h"><p class="eyebrow">Knowledge check</p><h2 id="quiz-h">Test your understanding</h2><div id="quiz" data-topic="js"></div></section></div>
+<div class="container"><nav class="pager" aria-label="Topic navigation"><a class="pager-link prev" href="css.html"><small>Previous</small><span><i class="fas fa-arrow-left"></i> CSS</span></a><a class="pager-link next" href="bs.html"><small>Next</small><span>Bootstrap <i class="fas fa-arrow-right"></i></span></a></nav></div>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-5"><div class="footer-brand"><img src="images/logo.png" alt="" width="44" height="44"><span>Suhana Prabeen</span></div><p class="mb-0">A full stack development portfolio covering the fundamentals: how the web fits together, HTML, CSS, JavaScript and Bootstrap.</p></div>
+      <div class="col-6 col-lg-3 offset-lg-1"><h5>Explore</h5><ul class="footer-links"><li><a href="index.html">Home</a></li><li><a href="fullstack.html">Full Stack</a></li><li><a href="html.html">HTML</a></li><li><a href="css.html">CSS</a></li><li><a href="js.html">JavaScript</a></li><li><a href="bs.html">Bootstrap</a></li></ul></div>
+      <div class="col-6 col-lg-3"><h5>Connect</h5><div class="social-links"><!-- Add your real profile URLs to the commented icons below, then uncomment them. -->
+        <!-- <a href="#" class="social-icon" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a> -->
+        <!-- <a href="#" class="social-icon" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a> -->
+        <!-- <a href="#" class="social-icon" aria-label="Instagram"><i class="fab fa-instagram"></i></a> -->
+        <a href="https://wa.me/9779700005604" class="social-icon" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a></div></div>
+    </div>
+    <div class="footer-bottom text-center">&copy; 2026 Suhana Prabeen. All rights reserved.</div>
+  </div>
+</footer>
+<button class="top-move" id="move-top" type="button" aria-label="Back to top"><i class="fas fa-arrow-up"></i></button>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+<script src="playground.js"></script>
+<script src="quiz.js"></script>
+
+</body>
+</html>
